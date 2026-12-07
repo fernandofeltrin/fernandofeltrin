@@ -1,5 +1,5 @@
 <h1 align="center">Olá Mundo!!! 👋 Prof. Eng. Fernando Feltrin aqui...</h1>
-<h3 align="center">Engenheiro da Computação com especializações na área de neurociências e inteligência artificial, Professor licenciado para docência de nível técnico e superior, Autor de mais de 50 livros sobre programação de computadores e neurociências e responsável pelo desenvolvimento e implementação de ferramentas voltadas a visão computacional e modelos de redes neurais artificiais aplicadas à Radiologia (Diagnóstico por Imagem) / Neurologia.</h3>
+<h3 align="center">Especialista em Neuroimagem, Neuropsicologia e Neurociências, com atuação em diagnóstico por imagem, avaliação neuropsicológica e reabilitação cognitiva. Pós-graduado em Imagenologia Médica, Psicologia Clínica, Neuropsicologia, Neurociências e Análise Comportamental Aplicada ao Autismo. Pesquisador premiado e autor de mais de 50 obras técnicas. Desenvolve soluções em visão computacional e redes neurais artificiais aplicadas ao diagnóstico por imagem em neurologia.</h3>
 <h3 align="left">Contato:</h3>
 <h4 align="left">fernando2rad@gmail.com // (55) 99135-7259</h4>
 <p align="left">
